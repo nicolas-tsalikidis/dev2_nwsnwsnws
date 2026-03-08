@@ -1,0 +1,13 @@
+<section class="page-head">
+  <h1 class="page-title"><%= title %></h1>
+</section>
+
+<section class="news-list">
+  <% news.forEach((article) => { %>
+    <article class="card">
+      <h2 class="card-title"><a href="/news/<%= article.slug %>"><%= article.title %></a></h2>
+      <div class="card-meta"><small><%= article.date %></small></div>
+      <p class="card-excerpt"><%= article.content.substring(0, 160) %>…</p>
+    </article>
+  <% }) %>
+</section>
